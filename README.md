@@ -92,6 +92,19 @@ Tested on macOS with Spec Kit 1.4.0 and GitHub Copilot.
 
 ## Installation
 
+### From GitHub (Recommended)
+
+Install the published release from an initialized Spec Kit project:
+
+```bash
+specify extension add enterprise-audit \
+  --from https://github.com/wilkom2009/speckit-extension-enterprise-audit/archive/refs/tags/v0.1.0.zip
+```
+
+Review and confirm the external source when prompted.
+
+### Local Development
+
 From the root of an initialized Spec Kit project, install
 the extension from a local checkout:
 
@@ -211,3 +224,14 @@ isolated temporary directories.
 - Rules are predefined and non-configurable.
 - Copilot execution depends on agent behavior and permissions.
 - Integration testing is currently limited to macOS.
+
+## Author
+
+**Wilson Koffi KOMLAN**  
+Technical Lead | Software Architecture | Engineering Leadership | AI Enablement
+
+[GitHub](https://github.com/wilkom2009)
+
+## License
+
+Released under the [MIT License](LICENSE).
