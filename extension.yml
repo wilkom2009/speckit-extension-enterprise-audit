@@ -1,0 +1,19 @@
+schema_version: "1.0"
+
+extension:
+  id: enterprise-audit
+  name: "Enterprise Artifact Audit"
+  version: "0.1.0"
+  description: "Check Spec Kit artifacts against Java Enterprise preset conventions."
+  author: "Wilson Koffi KOMLAN"
+  license: MIT
+  effect: read-only
+
+requires:
+  speckit_version: ">=1.4.0,<2.0.0"
+
+provides:
+  commands:
+    - name: speckit.enterprise-audit.check
+      file: commands/speckit.enterprise-audit.check.md
+      description: "Run structural checks EA-001 to EA-005 in read-only mode."
